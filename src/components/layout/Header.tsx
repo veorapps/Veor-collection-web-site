@@ -143,7 +143,7 @@ export function Header({ announcements, logo, navigation, siteName }: HeaderProp
 
       {isMenuOpen ? (
         <div className="fixed inset-0 z-50 lg:hidden" role="presentation">
-          <button aria-label="Menüyü kapat" className="absolute inset-0 bg-brand-ink/35" onClick={() => setIsMenuOpen(false)} type="button" />
+          <button aria-label="Menüyü kapatmak için arka plana tıkla" className="absolute inset-0 bg-brand-ink/35" onClick={() => setIsMenuOpen(false)} type="button" />
           <aside aria-label="Mobil navigasyon" aria-modal="true" className="relative h-full w-[min(23rem,88vw)] overflow-y-auto bg-brand-paper p-6 shadow-float" id="mobile-navigation" ref={menuPanelRef} role="dialog">
             <div className="flex items-center justify-between border-b border-brand-line pb-5">
               <BrandLink compact logo={logo} siteName={siteName} />
@@ -163,7 +163,7 @@ export function Header({ announcements, logo, navigation, siteName }: HeaderProp
       ) : null}
       {isSearchOpen ? (
         <div className="fixed inset-0 z-50 bg-brand-ink/40" role="presentation">
-          <button aria-label="Aramayı kapat" className="absolute inset-0" onClick={closeSearch} type="button" />
+          <button aria-label="Aramayı kapatmak için arka plana tıkla" className="absolute inset-0" onClick={closeSearch} type="button" />
           <section aria-label="Parfüm ara" aria-modal="true" className="search-panel-enter relative mx-auto mt-4 w-[calc(100%-2rem)] max-w-5xl border border-brand-line bg-brand-paper shadow-float sm:mt-8" role="dialog">
             <div className="px-5 py-5 sm:px-8 sm:py-7">
               <div className="flex items-start justify-between gap-5">
